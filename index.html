@@ -1,539 +1,167 @@
-<<<<<<< HEAD
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sarath Chandra | Portfolio</title>
+    <title>Sarath Chandra | Software Developer, Hyderabad</title>
+    <meta name="description" content="T. Sarath Chandra, NIT Karnataka computer science graduate in Hyderabad. Websites, Python tools, network security and RISC-V verification projects.">
+    <meta property="og:title" content="Sarath Chandra | Software Developer">
+    <meta property="og:description" content="Websites, Python tools, network security and RISC-V verification projects.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0d0d0d">
 
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- box-icons | remix-icons | google-fonts -->
-
-    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-
-    <link
-        href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
-        rel="stylesheet"
-    />
-
+    <link rel="icon" type="image/png" href="logo.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap"
-        rel="stylesheet"
-    >
-
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
     <!-- HEADER -->
-
     <header>
+        <a href="index.html" class="logo"><img src="logo.png" alt="Sarath Chandra, home" width="56" height="56"></a>
 
-        <a href="#" class="logo">
-            <img src="logo.png" alt="Logo">
-        </a>
-
-        <ul class="menulist">
-
-            <a href="#" class="active">Home</a>
-
+        <nav class="menulist" id="menu" aria-label="Main">
+            <a href="index.html" class="active" aria-current="page">Home</a>
             <a href="about.html">About</a>
-
             <a href="#services">Services</a>
-
-            <a href="#portfolio">Portfolio</a>
-
+            <a href="#portfolio">Projects</a>
             <a href="#contact">Contact</a>
-
-        </ul>
-
+        </nav>
 
         <div class="menu-right">
-
-            <a href="mailto:sarathchandra2385@gmail.com" class="menu-btn">
-
-                <span>Let's talk</span>
-
-                <i class="ri-message-3-line"></i>
-
-            </a>
-
-            <div class="bx bx-menu" id="menu-icon"></div>
-
-        </div>
-
-    </header>
-
-
-
-    <!-- HERO SECTION -->
-
-    <section class="hero">
-
-        <div class="hero-text">
-
-            <a href="#" class="h-line">
-
-                <i class="ri-shining-line"></i>
-
-                <span>Welcome to my Portfolio</span>
-
-            </a>
-
-
-            <h1>
-
-                Hi, I'm <br>
-
-                <span class="input"></span>
-
-            </h1>
-
-
-            <h4>
-
-                B.Tech CSE Graduate • Full Stack Developer • DSA & Problem Solving
-
-            </h4>
-
-
-            <p>
-
-                Passionate developer focused on building modern web applications,
-                cybersecurity projects,
-                AI-powered systems,
-                networking solutions,
-                and scalable software applications.
-
-            </p>
-
-
-
-            <!-- SOCIAL ICONS -->
-
-            <div class="social-icons">
-
-                <a
-                    href="https://www.instagram.com/_sharath__t/"
-                    target="_blank"
-                >
-                    <i class="ri-instagram-line"></i>
-                </a>
-
-
-                <a
-                    href="https://github.com/tsarathchandra2005"
-                    target="_blank"
-                >
-                    <i class="ri-github-fill"></i>
-                </a>
-
-
-                <a
-                    href="https://www.linkedin.com/in/sarath-chandra-tumula-754ba3281/"
-                    target="_blank"
-                >
-                    <i class="ri-linkedin-box-fill"></i>
-                </a>
-
-
-                <a href="mailto:sarathchandra2385@gmail.com">
-
-                    <i class="ri-mail-line"></i>
-
-                </a>
-
-            </div>
-
-
-
-            <!-- BUTTONS -->
-
-            <div class="h-btn">
-
-                <a
-                    href="https://github.com/tsarathchandra2005"
-                    class="btn1"
-                    target="_blank"
-                >
-
-                    My Works
-
-                    <i class="ri-arrow-right-s-line"></i>
-
-                </a>
-
-
-                <a href="CV.pdf" class="btn2" download>
-
-                    Download CV
-
-                    <i class="ri-download-2-line"></i>
-
-                </a>
-
-            </div>
-
-
-
-            <!-- SKILLS QUICK SHOWCASE -->
-
-            <div class="mini-skills">
-
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>React</span>
-                <span>Python</span>
-                <span>C++</span>
-                <span>DSA</span>
-                <span>Networking</span>
-                <span>Cybersecurity</span>
-                <span>Problem Solving</span>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- SERVICES SECTION -->
-
-    <section class="services" id="services">
-
-        <div class="service-text">
-
-            <h2>What I Do</h2>
-
-            <p>
-
-                I develop modern responsive websites,
-                full-stack applications,
-                AI-powered systems,
-                networking projects,
-                cybersecurity-related solutions,
-                and scalable backend architectures.
-
-            </p>
-
-        </div>
-
-
-        <div class="service-box">
-
-            <div class="service-card">
-
-                <i class="ri-code-box-line"></i>
-
-                <h3>Web Development</h3>
-
-                <p>
-                    Responsive frontend and backend web applications
-                    using modern technologies and optimized architectures.
-                </p>
-
-            </div>
-
-
-            <div class="service-card">
-
-                <i class="ri-code-s-slash-line"></i>
-
-                <h3>DSA & Competitive Programming</h3>
-
-                <p>
-                    Strong understanding of Data Structures,
-                    Algorithms,
-                    optimization techniques,
-                    and coding fundamentals using C++.
-                </p>
-
-            </div>
-
-
-            <div class="service-card">
-
-                <i class="ri-shield-check-line"></i>
-
-                <h3>Cybersecurity & Networking</h3>
-
-                <p>
-                    Networking concepts,
-                    Packet Tracer,
-                    simulations,
-                    and security-focused projects.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- PORTFOLIO SECTION -->
-
-    <section class="portfolio" id="portfolio">
-
-        <div class="portfolio-text">
-
-            <h2>Featured GitHub Projects</h2>
-
-        </div>
-
-
-        <div class="portfolio-box">
-
-
-            <a
-                href="https://github.com/Arnella16/Wormhole-attack-in-cooja"
-                target="_blank"
-                class="project-card"
-            >
-
-                <h3>Wormhole Attack in Cooja</h3>
-
-                <p>
-                    Cybersecurity and networking simulation project.
-                </p>
-
-            </a>
-
-
-
-            <a
-                href="https://github.com/mohittahiliani/quantum-networks-wifi"
-                target="_blank"
-                class="project-card"
-            >
-
-                <h3>Quantum Networks WiFi</h3>
-
-                <p>
-                    Networking and wireless communication research project.
-                </p>
-
-            </a>
-
-
-
-            <a
-                href="https://github.com/tsarathchandra2005/Django-FAQ-API-Multilingual-Cached-Admin-Friendly"
-                target="_blank"
-                class="project-card"
-            >
-
-                <h3>Django FAQ API</h3>
-
-                <p>
-                    Multilingual FAQ API with caching and admin support.
-                </p>
-
-            </a>
-
-
-
-            <a
-                href="https://github.com/tsarathchandra2005/react-MySql"
-                target="_blank"
-                class="project-card"
-            >
-
-                <h3>React MySQL Project</h3>
-
-                <p>
-                    Full-stack React and MySQL integrated application.
-                </p>
-
-            </a>
-
-        </div>
-        <!-- CONTACT SECTION -->
-
-<section class="contact" id="contact">
-
-    <div class="portfolio-text">
-
-        <span class="about-tag">
-            CONTACT
-        </span>
-
-        <h2>Let's Connect</h2>
-
-        <p>
-
-            Open for internships,
-            collaborations,
-            freelance work,
-            networking,
-            and exciting development opportunities.
-
-        </p>
-
-    </div>
-
-
-    <div class="portfolio-box">
-
-
-        <!-- EMAIL -->
-
-        <a
-            href="mailto:sarathchandra2385@gmail.com"
-            target="_blank"
-            class="project-card"
-        >
-
-            <i class="ri-mail-line"></i>
-
-            <h3>Email</h3>
-
-            <p>
-                sarathchandra2385@gmail.com
-            </p>
-
-        </a>
-
-
-
-        <!-- GITHUB -->
-
-        <a
-            href="https://github.com/tsarathchandra2005"
-            target="_blank"
-            class="project-card"
-        >
-
-            <i class="ri-github-fill"></i>
-
-            <h3>GitHub</h3>
-
-            <p>
-                github.com/tsarathchandra2005
-            </p>
-
-        </a>
-
-
-
-        <!-- LINKEDIN -->
-
-        <a
-            href="https://www.linkedin.com/in/sarath-chandra-tumula-754ba3281/"
-            target="_blank"
-            class="project-card"
-        >
-
-            <i class="ri-linkedin-box-fill"></i>
-
-            <h3>LinkedIn</h3>
-
-            <p>
-                Connect professionally with me
-            </p>
-
-        </a>
-
-
-
-        <!-- INSTAGRAM -->
-
-        <a
-            href="https://www.instagram.com/_sharath__t/"
-            target="_blank"
-            class="project-card"
-        >
-
-            <i class="ri-instagram-line"></i>
-
-            <h3>Instagram</h3>
-
-            <p>
-                @_sharath__t
-            </p>
-
-        </a>
-
-    </div>
-
-</section>
-
-    </section>
-
-
-
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-
-    <script src="script.js"></script>
-
-</body>
-</html>
-=======
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Portfolio Website</title>
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- 1)box-icons 2)remix icons 3)google-fonts -->
-    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
-</head>
-<body>
-    <header>
-        <a href="#" class="logo"><img src="logo.png" alt="Logo"></a>
-        <ul class="menulist">
-            <a href="#" class="active">Home</a>
-            <a href="about.html">About</a>
-            <a href="#">Services</a>
-            <a href="#">Portfolio</a>
-            <a href="mailto:sarathchandra2385@gmail.com">Contact</a>
-        </ul>
-        <div class="menu-right">
-            <a href="#" class="menu-btn">
-                <span>Let's talk</span>
-                <i class="ri-message-3-line"></i>
-            </a>
-            <div class="bx bx-menu" id="menu-icon"></div>
+            <a href="mailto:sarathchandra2385@gmail.com" class="menu-btn">Let's talk <i class="ri-message-3-line" aria-hidden="true"></i></a>
+            <button type="button" id="menu-icon" aria-label="Open menu" aria-controls="menu" aria-expanded="false"><i class="ri-menu-line" aria-hidden="true"></i></button>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="hero-text">
-            <a href="#" class="h-line">
-                <i class="ri-shining-line"></i>
-                <span>This is T. Sarath Chandra</span>
-            </a>
-            <h1>Hi, <br><span class="input"> </span></h1>
-            <h4>I am a 3rd Year B.Tech Student</h4>
-            <div class="social-icons">
-                <a href="https://www.instagram.com/_sharath__t/"><i class="ri-instagram-line"></i></a>
-            </div>
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <h1>Hi, I'm <span class="typed-line"><span class="input">Sarath Chandra</span></span></h1>
+            <h2>Software developer in Hyderabad, B.Tech CSE from NIT Karnataka</h2>
+            <p>I build websites, Python tools, and network security and chip verification projects. The code is on GitHub, and my two main projects come with automated tests.</p>
+
             <div class="h-btn">
-                <a href="https://github.com/tsarathchandra2005" class="btn1">My Works
-                    <i class="ri-arrow-right-s-line"></i>
-                </a>
-                <a href="CV.pdf" class="btn2" download>Download CV
-                    <i class="ri-download-2-line"></i>
-                 </a>
+                <a href="#portfolio" class="btn1">See my projects <i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+                <a href="CV.pdf" class="btn2" download>Download CV <i class="ri-download-2-line" aria-hidden="true"></i></a>
             </div>
-        </div>
-    </section>
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+            <div class="social-icons">
+                <a href="https://github.com/tsarathchandra2005" target="_blank" rel="noopener" aria-label="GitHub"><i class="ri-github-fill" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/sarath-chandra-tumula-754ba3281/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ri-linkedin-box-fill" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/_sharath__t/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ri-instagram-line" aria-hidden="true"></i></a>
+                <a href="mailto:sarathchandra2385@gmail.com" aria-label="Email"><i class="ri-mail-line" aria-hidden="true"></i></a>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services">
+            <h2 class="section-title">What I do</h2>
+
+            <div class="card-grid">
+                <div class="card">
+                    <i class="ri-layout-4-line card-icon" aria-hidden="true"></i>
+                    <h3>Websites for businesses</h3>
+                    <p>Fast pages that work well on a phone, with your services, photos, location, and call and WhatsApp buttons.</p>
+                </div>
+                <div class="card">
+                    <i class="ri-code-s-slash-line card-icon" aria-hidden="true"></i>
+                    <h3>Python tools and APIs</h3>
+                    <p>Dashboards, automation, data processing and REST APIs, using Python, Django and React.</p>
+                </div>
+                <div class="card">
+                    <i class="ri-shield-check-line card-icon" aria-hidden="true"></i>
+                    <h3>Networks and verification</h3>
+                    <p>Traffic analysis and attack detection, plus Verilog design and testing for RISC-V hardware.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="portfolio">
+            <h2 class="section-title">Projects</h2>
+
+            <article class="feature">
+                <a href="https://github.com/tsarathchandra2005/ai-network-analyzer" target="_blank" rel="noopener" class="feature-image">
+                    <img src="images/network-analyzer.png" alt="Bar chart of how many seconds the monitor took to detect each simulated attack" width="1000" height="830" loading="lazy">
+                </a>
+                <div>
+                    <h3>AI-Powered Network Analyzer</h3>
+                    <p>A home network monitor for Windows, written in Python. It captures live traffic, explains why a connection is slow, and warns about port scans, ARP spoofing, data theft and other attacks.</p>
+                    <ul>
+                        <li>Caught 9 of 9 standard simulated attacks, and 2 of 6 designed to evade it</li>
+                        <li>XGBoost model trained on two public intrusion datasets</li>
+                        <li>230 automated tests, run on Windows and Linux</li>
+                    </ul>
+                    <a href="https://github.com/tsarathchandra2005/ai-network-analyzer" target="_blank" rel="noopener" class="text-link">View the code <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </div>
+            </article>
+
+            <article class="feature">
+                <a href="https://github.com/tsarathchandra2005/mini-soc" target="_blank" rel="noopener" class="feature-image">
+                    <img src="images/mini-soc.png" alt="Waveform of the UART transmitter sending its first bytes" width="640" height="236" loading="lazy">
+                </a>
+                <div>
+                    <h3>mini-soc</h3>
+                    <p>A small RISC-V system-on-chip in Verilog, built around the open-source PicoRV32 core, with one test framework that runs on both QEMU and the simulated chip.</p>
+                    <ul>
+                        <li>My own DMA engine, UART and bus logic</li>
+                        <li>Tests caught 18 of 19 bugs planted on purpose; the last one doesn't change behaviour</li>
+                        <li>Tests run automatically on every push</li>
+                    </ul>
+                    <a href="https://github.com/tsarathchandra2005/mini-soc" target="_blank" rel="noopener" class="text-link">View the code <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a>
+                </div>
+            </article>
+
+            <div class="card-grid">
+                <a href="https://github.com/Arnella16/Wormhole-attack-in-cooja" target="_blank" rel="noopener" class="card">
+                    <h3>Wormhole attack in Cooja</h3>
+                    <p>Team project at NITK. Simulates a wormhole attack on an IoT network and detects it from round-trip times.</p>
+                </a>
+                <a href="https://github.com/tsarathchandra2005/Django-FAQ-API-Multilingual-Cached-Admin-Friendly" target="_blank" rel="noopener" class="card">
+                    <h3>Django FAQ API</h3>
+                    <p>REST API for FAQs, with an admin panel, a rich-text editor, and cached translation of questions into eight languages.</p>
+                </a>
+                <a href="https://github.com/tsarathchandra2005/react-MySql" target="_blank" rel="noopener" class="card">
+                    <h3>MySQL table builder</h3>
+                    <p>React form that turns column names and types into a ready-to-use CREATE TABLE statement.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2 class="section-title">Let's talk</h2>
+            <p class="section-intro">Need a website, or want to work together? Email me what you have in mind.</p>
+
+            <div class="card-grid contact-grid">
+                <a href="mailto:sarathchandra2385@gmail.com" class="card">
+                    <i class="ri-mail-line card-icon" aria-hidden="true"></i>
+                    <h3>Email</h3>
+                    <p>sarathchandra2385@gmail.com</p>
+                </a>
+                <a href="https://github.com/tsarathchandra2005" target="_blank" rel="noopener" class="card">
+                    <i class="ri-github-fill card-icon" aria-hidden="true"></i>
+                    <h3>GitHub</h3>
+                    <p>tsarathchandra2005</p>
+                </a>
+                <a href="https://www.linkedin.com/in/sarath-chandra-tumula-754ba3281/" target="_blank" rel="noopener" class="card">
+                    <i class="ri-linkedin-box-fill card-icon" aria-hidden="true"></i>
+                    <h3>LinkedIn</h3>
+                    <p>Sarath Chandra Tumula</p>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>T. Sarath Chandra, Hyderabad</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
->>>>>>> 7f7bc1080bf694946ba21b3ee1e1d7af917c8a48
