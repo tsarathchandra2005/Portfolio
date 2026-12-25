@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your Café (demo website)</title>
+    <meta name="description" content="Demo café website built by Sarath Chandra. Not a real business.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#0f3d36">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500..800&family=Mukta:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <p class="demo-note">Demo website by Sarath Chandra. This is not a real café. <a href="../../index.html#portfolio">Back to portfolio</a></p>
+
+    <header>
+        <a class="brand" href="#top">Your Café</a>
+        <nav aria-label="Main">
+            <a href="#menu">Menu</a>
+            <a href="#order">Order</a>
+            <a href="#visit">Visit</a>
+        </nav>
+    </header>
+
+    <main id="top">
+
+        <section class="hero">
+            <div>
+                <h1>Fresh coffee, hot snacks.</h1>
+                <p>Choose what you want, send your order on WhatsApp and pick it up at the counter.</p>
+                <div class="actions">
+                    <a class="button" href="#menu">See the menu</a>
+                    <span class="status" id="status">Open daily, 7:30 am to 9:30 pm</span>
+                </div>
+            </div>
+            <svg viewBox="40 0 320 410" class="cup" aria-hidden="true" focusable="false">
+                <g class="steam">
+                    <path d="M165 88C150 68 180 52 165 28"/>
+                    <path d="M200 82C185 60 215 44 200 16"/>
+                    <path d="M235 88C220 68 250 52 235 28"/>
+                </g>
+                <ellipse cx="200" cy="300" rx="130" ry="24" fill="#7d9a94"/>
+                <path d="M126 122L150 330H250L274 122Z" fill="#d5e2de"/>
+                <path d="M126 122L150 330H176L158 122Z" fill="#f4faf8"/>
+                <ellipse cx="200" cy="122" rx="74" ry="17" fill="#f4faf8"/>
+                <ellipse cx="200" cy="124" rx="64" ry="12" fill="#a4632f"/>
+                <ellipse cx="192" cy="123" rx="40" ry="6" fill="#d9a066"/>
+                <path d="M70 300A130 24 0 0 0 330 300L304 382Q200 406 96 382Z" fill="#b9cdc7"/>
+                <path d="M70 300A130 24 0 0 0 130 320L142 392Q116 389 96 382Z" fill="#e3eeeb"/>
+                <path d="M70 300A130 24 0 0 0 330 300" fill="none" stroke="#f4faf8" stroke-width="5"/>
+            </svg>
+        </section>
+
+        <section id="menu">
+            <h2>Menu</h2>
+            <div class="menu">
+                <div>
+                    <h3>Coffee and tea</h3>
+                    <ul>
+                        <li data-item="Filter coffee" data-price="40"><b>Filter coffee</b><span>₹40</span></li>
+                        <li data-item="Ginger tea" data-price="30"><b>Ginger tea</b><span>₹30</span></li>
+                        <li data-item="Cappuccino" data-price="120"><b>Cappuccino</b><span>₹120</span></li>
+                        <li data-item="Cold coffee" data-price="110"><b>Cold coffee</b><span>₹110</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Snacks</h3>
+                    <ul>
+                        <li data-item="Veg puff" data-price="35"><b>Veg puff</b><span>₹35</span></li>
+                        <li data-item="Onion samosa" data-price="25"><b>Onion samosa</b><span>₹25</span></li>
+                        <li data-item="Paneer sandwich" data-price="130"><b>Paneer sandwich</b><span>₹130</span></li>
+                        <li data-item="Banana cake slice" data-price="80"><b>Banana cake slice</b><span>₹80</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="order" class="order">
+            <div>
+                <h2>Your order</h2>
+                <p id="empty">Nothing here yet. Add something from the menu.</p>
+                <ul id="summary"></ul>
+                <p class="total" id="total" hidden></p>
+            </div>
+            <form id="order-form">
+                <label for="name">Your name</label>
+                <input id="name" name="name" autocomplete="name" required maxlength="60">
+                <label for="pickup">Pick up</label>
+                <select id="pickup" name="pickup">
+                    <option value="as soon as it's ready">As soon as it's ready</option>
+                    <option value="in 30 minutes">In 30 minutes</option>
+                    <option value="in 1 hour">In 1 hour</option>
+                </select>
+                <button class="button" type="submit">Send order on WhatsApp</button>
+                <p id="problem" class="problem" role="alert"></p>
+                <p class="hint">WhatsApp opens with the order written out. In this demo it goes to Sarath, who built the site, and no food is made.</p>
+            </form>
+        </section>
+
+        <section id="visit" class="visit">
+            <div>
+                <h2>Visit</h2>
+                <p>Your address and a nearby landmark go here, with a map pinned to your door.</p>
+                <p>Open daily, 7:30 am to 9:30 pm.</p>
+            </div>
+            <iframe title="Example map of Hyderabad" src="https://www.google.com/maps?q=Hyderabad&amp;z=11&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Want a website like this for your business? <a href="https://wa.me/919100962708?text=Hi%20Sarath%2C%20I%20saw%20your%20demo%20website%20and%20want%20one%20for%20my%20business." target="_blank" rel="noopener">Message Sarath on WhatsApp</a></p>
+    </footer>
+
+    <a class="order-bar" id="order-bar" href="#order" hidden></a>
+
+    <script src="script.js"></script>
+</body>
+</html>

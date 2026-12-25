@@ -8,6 +8,7 @@ My portfolio website, written in plain HTML, CSS and JavaScript with no build st
 
 | Project | What it is |
 |---|---|
+| [Business website demo](demo/cafe/) | Sample café website, not a real business |
 | [AI-Powered Network Analyzer](https://github.com/tsarathchandra2005/ai-network-analyzer) | Windows network monitor in Python: live capture, attack detection, XGBoost model, dashboard |
 | [mini-soc](https://github.com/tsarathchandra2005/mini-soc) | RISC-V system-on-chip in Verilog, with one test framework for QEMU and simulation |
 | [Wormhole attack in Cooja](https://github.com/Arnella16/Wormhole-attack-in-cooja) | Team project at NITK on detecting a wormhole attack in an IoT network |
@@ -23,6 +24,7 @@ My portfolio website, written in plain HTML, CSS and JavaScript with no build st
 | `style.css` | Styles for both pages |
 | `script.js` | Typing effect and phone menu |
 | `images/` | Photo and project images |
+| `demo/cafe/` | Demo café website |
 | `CV.pdf` | CV download |
 
 ## Run it locally
